@@ -1,7 +1,7 @@
 {
  "name": "Paper views",
  "paper": "Paper views of “Contrastive embedding density estimation with locality sensitive hashing for triggering, targeted and general searches at the HL-LHC” (draft of 6 December 2026) and its supplement",
- "built": "2026-12-08",
+ "built": "2026-12-09",
  "note": "One view per figure and table of the paper, in the paper’s order. HL-LHC: simulated, thresholds moved, the trigger of record 14 bits by 20 tables, eight trainings by 20 plane draws, score mean of the logarithms of the counts; Run 3: recorded zero-bias background, simulated signal.",
  "views": [
   {
